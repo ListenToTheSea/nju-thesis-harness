@@ -1,0 +1,10 @@
+{
+  "SKILL.md": "014798dd6b331d847915e6420462d435c519ce73eb7ae3c3b54cca0b9a0f1295",
+  "agents/openai.yaml": "2dc23e080b6a48c599431e5020443dac04ce83355bec6af27506c4652d009aaa",
+  "assets/academic.docx": "c271c3ff126f6b372187279d1b95174454b36e0a8b27898ea8b54c467d149133",
+  "assets/professional.docx": "a291359af2720318bce94e775d15ba68fa8f214ac99e1987950b70acc5945a1c",
+  "references/rules.md": "1739ae8ce385a699f26fcf219d745eb6f147bb3ce0c7be92cb157982c9a65aa0",
+  "references/word.md": "c210b2c3c60d8f9da2f2f16bb606f1ce39b0ba67e8a8b4acd9196a26df19a9fb",
+  "references/writing.md": "2cf55710de95e6f3ead249b382ed94fefb6ae26e2c203f69cdb8ab596d0947fd",
+  "scripts/thesis.py": "4b5adbf0d5cbb0637f3f18457dbba94e21291ed87e4e118ff791a4424524c63a"
+}
